@@ -1,0 +1,32 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  align-items: flex-start;
+}
+
+.hero__title {
+  font-size: clamp(2.5rem, 8vw, 6rem);
+  line-height: 1.1;
+}
+
+.hero__shape {
+  position: absolute;
+  width: 7rem;
+  aspect-ratio: 1;
+  cursor: grab;
+  touch-action: none;
+}
+
+.hero__shape--circle {
+  top: 18%;
+  right: 12%;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.hero__shape--square {
+  bottom: 16%;
+  right: 28%;
+  border-radius: 1.25rem;
+  background: var(--accent-2);
+}
